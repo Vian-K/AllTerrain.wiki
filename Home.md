@@ -4,3 +4,5 @@
 
 ## [Wireframe](./Wireframe.md)
 
+## [Schema](./Schema.md)
+
