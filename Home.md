@@ -2,3 +2,5 @@
 
 ## [User Stories](./UserStories.md)
 
+## [Wireframe](./Wireframe.md)
+
