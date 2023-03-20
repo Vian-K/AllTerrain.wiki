@@ -23,6 +23,13 @@ Log Out
   * While on any page of the site:
   * I can log out of my account and be redirected to a page displaying several popular businesses so that I can easily log out to keep my information secure.
 
+## Campsites
+* As a logged in user, I would like to be able to create a campsite that I have visited to via coordinates or a pin on the location I am at on the map.
+  * As logged in user I can
+    * Create a campsite that I have visited
+    * Edit the features that I have listed in my campsite listing.
+    * Delete a campsite that I have created
+
 ## Map
 * As any user, logged in or not. I want to be able to look through the map API and see campsites that have been created by other users.
   * I would like the map to be visible on the home page and not require a log in to be viewed.
