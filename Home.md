@@ -6,5 +6,5 @@
 
 ## [Schema](./Schema.md)
 
-## [Redux Store Shape](./reduxstore.md)
+
 
