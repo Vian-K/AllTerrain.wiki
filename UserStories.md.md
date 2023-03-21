@@ -36,6 +36,8 @@
     * Create a list of items that I would take.
     * Delete the checklist I have created.
     * interact with clickable checkbox for each item as I go through my list.
+  * As a user not logged in
+    * I would be prompted to log in to create, view, and delete checklists.
 
 ## Reviews
 * As any user, logged in or not. I want to be able to view reviews on campsites created by other users.
