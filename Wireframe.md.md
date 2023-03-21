@@ -13,3 +13,7 @@
 ## Reviews
 
 ![image](https://user-images.githubusercontent.com/110942717/226702198-9a5fec3b-c752-4882-9cb1-20c2ee6225fc.png)
+
+## Checklist
+
+![image](https://user-images.githubusercontent.com/110942717/226704113-5b05745e-2b61-4d0e-8d0a-8d273eb177b7.png)
