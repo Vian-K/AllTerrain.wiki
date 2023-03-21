@@ -6,3 +6,6 @@
 
 ![image](https://user-images.githubusercontent.com/110942717/226698273-7b55a3f1-49fd-4560-9e61-b774cc2a30ce.png)
 
+## Campsite Info
+
+![image](https://user-images.githubusercontent.com/110942717/226701741-7a7dc9bd-69cb-4c6d-9a50-593c2e47bd1f.png)
