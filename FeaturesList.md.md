@@ -18,8 +18,8 @@ Any logged in user will be able to create a campsite with image(s), location and
 ## Reviews
 Users must create an account and log in in order to post and delete reviews on campsites that they have visited. Users will not be able to modify reviews that they have not created themselves.
 
-## Guides
-Users can create guides 
+## Checklist
+Users can create customizable checklists for any road trip or camping necessities. User can create a checklist for packing in order to have an organized list for what to take on their trip.
 
 ## My Places
 Users must create an account and log in in order to add campsites to their "My places". Users will be able to add campsites to their "My places" by clicking a save button on the campsite page or by clicking a save button on the map API.
