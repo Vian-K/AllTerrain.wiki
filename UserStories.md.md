@@ -18,7 +18,7 @@
 * When I enter invalid data on the log-in form:
  * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password) so that I can try again without needing to refill forms I entered valid data into..
 
-Log Out
+### Log Out
 * As a logged-in user, I want to be able to log out of my account via an easy to find log-out button on the navigation bar.
   * While on any page of the site:
   * I can log out of my account and be redirected to a page displaying several popular businesses so that I can easily log out to keep my information secure.
@@ -32,8 +32,10 @@ Log Out
 
 ## Checklist
 * As a logged in user, I would like to create a checklist for items that I would take on a camping or road trip.
-  * I would like to create a list of items that I would take.
-  * I would like an interactive clickable checkbox for each item as I go through my list.
+  * As a logged in user I can
+    * Create a list of items that I would take.
+    * Delete the checklist I have created.
+    * interact with clickable checkbox for each item as I go through my list.
 
 ## Reviews
 * As any user, logged in or not. I want to be able to view reviews on campsites created by other users.
