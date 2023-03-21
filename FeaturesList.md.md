@@ -15,11 +15,11 @@ As a logged in user, I want to log out via an easy to find log out button on the
 ## Campsites
 Any logged in user will be able to create a campsite with image(s), location and land type. Each campsite will have additional specifications such as road difficulty and accessibility, cleanliness, and available cellular data.
 
-## Map
-All users, whether logged in or not, will be able to use a map API where they can look through campsites that have been added by other users.
-
 ## Reviews
 Users must create an account and log in in order to post and delete reviews on campsites that they have visited. Users will not be able to modify reviews that they have not created themselves.
+
+## Guides
+Users can create guides 
 
 ## My Places
 Users must create an account and log in in order to add campsites to their "My places". Users will be able to add campsites to their "My places" by clicking a save button on the campsite page or by clicking a save button on the map API.
