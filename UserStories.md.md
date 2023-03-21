@@ -30,6 +30,12 @@
     * Edit the features that I have listed in my campsite listing.
     * Delete a campsite that I have created
 
+## Reviews
+* As any user, logged in or not. I want to be able to view reviews on campsites created by other users.
+  * As a logged in user 
+    * I would like to be able to post a review on campsites that I have visited. This review will also contain a rating with stars.
+    * I would like to be able to delete a review that I have created.
+
 ## Checklist
 * As a logged in user, I would like to create a checklist for items that I would take on a camping or road trip.
   * As a logged in user I can
@@ -38,12 +44,6 @@
     * Interact with clickable checkbox for each item as I go through my list.
   * As a user not logged in
     * I would be prompted to log in to create, view, and delete checklists.
-
-## Reviews
-* As any user, logged in or not. I want to be able to view reviews on campsites created by other users.
-  * As a logged in user 
-    * I would like to be able to post a review on campsites that I have visited. This review will also contain a rating with stars.
-    * I would like to be able to delete a review that I have created.
 
 ## My Places
 * Only as a logged in user, I would like to be able to add campsites that I have visited and would like to keep track of incase I would like to visit again.
