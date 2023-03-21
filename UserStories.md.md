@@ -35,7 +35,7 @@
   * As a logged in user I can
     * Create a list of items that I would take.
     * Delete the checklist I have created.
-    * interact with clickable checkbox for each item as I go through my list.
+    * Interact with clickable checkbox for each item as I go through my list.
   * As a user not logged in
     * I would be prompted to log in to create, view, and delete checklists.
 
