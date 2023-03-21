@@ -9,3 +9,7 @@
 ## Campsite Info
 
 ![image](https://user-images.githubusercontent.com/110942717/226701741-7a7dc9bd-69cb-4c6d-9a50-593c2e47bd1f.png)
+
+## Reviews
+
+![image](https://user-images.githubusercontent.com/110942717/226702198-9a5fec3b-c752-4882-9cb1-20c2ee6225fc.png)
