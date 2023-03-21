@@ -30,9 +30,10 @@ Log Out
     * Edit the features that I have listed in my campsite listing.
     * Delete a campsite that I have created
 
-## Map
-* As any user, logged in or not. I want to be able to look through the map API and see campsites that have been created by other users.
-  * I would like the map to be visible on the home page and not require a log in to be viewed.
+## Checklist
+* As a logged in user, I would like to create a checklist for items that I would take on a camping or road trip.
+  * I would like to create a list of items that I would take.
+  * I would like an interactive clickable checkbox for each item as I go through my list.
 
 ## Reviews
 * As any user, logged in or not. I want to be able to view reviews on campsites created by other users.
